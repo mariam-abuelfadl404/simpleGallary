@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Image Gallery</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Gallery</h1>
+            <div class="tabs">
+                <button class="tab active" data-category="all">Option 1</button>
+                <button class="tab" data-category="nature">Option 2</button>
+                <button class="tab" data-category="abstract">Option 3</button>
+                <button class="tab" data-category="architecture">Option 4</button>
+                <button class="tab" data-category="art">Option 5</button>
+                <button class="tab" data-category="misc">Option 6</button>
+            </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery">
+            <!-- Images will be inserted here by JavaScript -->
+        </div>
+
+        <div class="device-icons">
+            <div class="device-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2"/>
+                    <line x1="8" y1="21" x2="16" y2="21"/>
+                    <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+                <span>Desktop</span>
+            </div>
+            <div class="device-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="5" y="2" width="14" height="20" rx="2"/>
+                    <line x1="12" y1="18" x2="12" y2="18"/>
+                </svg>
+                <span>Tablet</span>
+            </div>
+            <div class="device-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="7" y="2" width="10" height="20" rx="2"/>
+                    <line x1="12" y1="18" x2="12" y2="18"/>
+                </svg>
+                <span>Mobile</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="close-btn" id="closeBtn">&times;</button>
+            <img src="" alt="Lightbox image" id="lightboxImg">
+            <button class="nav-btn prev-btn" id="prevBtn">‹</button>
+            <button class="nav-btn next-btn" id="nextBtn">›</button>
+        </div>
+    </div>
+    <script src="/js/script.js"></script>
+</body>
+</html>
